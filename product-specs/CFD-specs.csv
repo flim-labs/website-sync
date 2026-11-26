@@ -1,2 +1,2 @@
 Part number,Product name,Time Walk,Timing Jitter,Polarity,Min Input Threshold,Outputs
-CFD-X02-A,Constant Fraction Discriminator,±100 ps*,<15 ps,Positive or negative,100 mV,"2× SMA LVTTL, 2× USB-C LVDS."
+CFD-X02-A,Constant Fraction Discriminator,±100 ps*,<15 ps,Positive or negative,100 mV,2 × SMA: 2.5 V digital LVTTL at 50 Ω. 2 × USB Type-C: LVDS.
