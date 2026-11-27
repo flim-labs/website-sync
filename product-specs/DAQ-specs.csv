@@ -1,0 +1,4 @@
+Part Number,Product Name,Detector Channels,Single-Shot Timing Precision,TCSPC Time-Bin Width,TCSPC Histogram,Max Count Rate,Laser Sync Rate
+FL-DAQ-02,FLIM Data Acquisition Card,2 SMA / LVDS,300 ps (σ/√2),48 ps @ 80 MHz; 96 ps @ 40 MHz; 192 ps @ 20 MHz; 384 ps @ 10 MHz,256 fixed time bins,100 Mcounts/s,10–80 MHz
+FL-DAQ-04,FLIM Data Acquisition Card,4 SMA / LVDS,300 ps (σ/√2),48 ps @ 80 MHz; 96 ps @ 40 MHz; 192 ps @ 20 MHz; 384 ps @ 10 MHz,256 fixed time bins,100 Mcounts/s,10–80 MHz
+FL-DAQ-08,FLIM Data Acquisition Card,8 SMA / LVDS,300 ps (σ/√2),48 ps @ 80 MHz; 96 ps @ 40 MHz; 192 ps @ 20 MHz; 384 ps @ 10 MHz,256 fixed time bins,100 Mcounts/s,10–80 MHz
