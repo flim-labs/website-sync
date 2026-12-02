@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "pageType": "product",
+  "name": "Constant Fraction Discriminator",
+  "slogan": "Timing is Everything",
+  "abstract": "When your application depends on picosecond timing, the trigger matters. The FLIM LABS CFD eliminates amplitude walk from fast detector pulses, delivering stable and reliable event timing for TCSPC, FLIM, LiDAR, time-of-flight, particle detection, and any system where timing precision is critical. Powered over USB, our CFD requires no software or complex configuration, and is ready to use in minutes.",
+  "keyFeatures": [
+    "Converts fast analog pulses (PMT, SPAD, APD, MCP, HyD) into precise digital timing signals",
+    "Eliminates amplitude walk for stable triggering independent of pulse height variations",
+    "Sub-15 ps jitter for picosecond-level timing accuracy",
+    "Handles both positive and negative input signals with a simple polarity switch",
+    "Adjustable output pulse width and physical delay line for flexible signal conditioning",
+    "Quad output for simultaneous connection to multiple instruments",
+    "USB-powered, no software required — ready to integrate in minutes"
+  ],
+  "productConfigurationTable": {
+    "url": "https://raw.githubusercontent.com/flim-labs/website-sync/main/product-specs/CFD-specs.csv"
+  },
+  "packageContent": [
+    "CFD Module",
+    "SMA coaxial cable (fixed delay line)",
+    "USB Type-C power cable",
+    "Threshold calibration screwdriver",
+    "Product Documentation"
+  ]
+}
