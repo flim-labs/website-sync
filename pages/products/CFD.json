@@ -22,5 +22,26 @@
     "USB Type-C power cable",
     "Threshold calibration screwdriver",
     "Product Documentation"
+  ],
+  "heroImg": {
+    "url": "https://raw.githubusercontent.com/flim-labs/website-sync/main/images/CFD/cfd-website-hero.png"
+  },
+  "pdfDocumentation": [
+    {
+      "label": "Spec sheet",
+      "url": "https://raw.githubusercontent.com/flim-labs/docs/main/cfd/CFD-specsheet.pdf"
+    },
+    {
+      "label": "User manual",
+      "url": "https://raw.githubusercontent.com/flim-labs/docs/main/cfd/CFD-manual.pdf"
+    },
+    {
+      "label": "Quick-start guide",
+      "url": "https://raw.githubusercontent.com/flim-labs/docs/main/cfd/CFD-quickstart.pdf"
+    },
+    {
+      "label": "2D drawing",
+      "url": "https://raw.githubusercontent.com/flim-labs/docs/main/cfd/CFD-2Ddrawing.pdf"
+    }
   ]
 }
