@@ -17,11 +17,11 @@
     "url": "https://raw.githubusercontent.com/flim-labs/website-sync/main/product-specs/CFD-specs.csv"
   },
   "packageContent": [
-    "CFD Module",
+    "CFD module",
     "SMA coaxial cable (fixed delay line)",
     "USB Type-C power cable",
     "Threshold calibration screwdriver",
-    "Product Documentation"
+    "Printed CFD quick start guide"
   ],
   "heroImg": {
     "url": "https://raw.githubusercontent.com/flim-labs/website-sync/main/images/CFD/cfd-website-hero.png"
